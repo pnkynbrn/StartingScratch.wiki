@@ -11,7 +11,7 @@ Firstly go through the scratch cards, these give the small techniques that are c
 * Scratch Website
 * Download the Scratch 
 * Scratch Cards
-  + handy cards that can be downloaded
+  + handy cards that can be downloaded and made to help remember scratch programming techniques(tricks) 
 * book (free on-line reading)
 * website 
   + Has resources can 
